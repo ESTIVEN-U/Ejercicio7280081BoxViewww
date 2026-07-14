@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio7280081BoxView.PaginaDos"
+             Title="PaginaDos">
+    <VerticalStackLayout>
+        <Label 
+            Text="PAGINA DOS!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <BoxView
+            Color="Blue"
+            WidthRequest="100"
+            HeightRequest="100"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label
+            Text="CREA DOS BoxView MAS"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
